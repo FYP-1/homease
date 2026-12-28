@@ -1,49 +1,35 @@
-# Homease — Front-End & UML Use Case Blueprint
+# Homease — Front-End Prototype & UML Use Cases
 
-Homease is a CSSE4183 Final Year Project connecting customers with admin-verified household service providers. This branch contains the **Dart front-end prototype, tests, and UML PlantUML sources**.
+FYP front-end deliverable for **Homease** (CSSE4183, students Saif Haider Khan and Talha Rehan).
+This branch (`feature/frontend-usecase-blueprint`) contains the UML use case diagrams and a tested Flutter prototype. `main` is unchanged.
 
-> **Stage:** Front-end prototype with in-memory mock repositories. Supabase Auth, SQL migrations, RLS, Storage policies, and remote repositories are not implemented.
+## What is included on this branch
 
-## Important package note
+- **Canonical Flutter prototype:** `lib/homease_app.dart` (Material 3, Riverpod, mock in-memory repository).
+  - `lib/main.dart` / `lib/main_mobile.dart` — mobile app (guest discovery, login gate, provider profile, booking request, customer/provider booking transitions, contact privacy, reviews, no-show flag).
+  - `lib/main_admin.dart` — separate admin portal entry (admin login, overview, verification review with mandatory document-deletion confirmation, read-only booking records).
+  - Files under `lib/core`, `lib/data`, `lib/mobile`, `lib/admin`, `lib/widgets` on this branch are comment-only placeholders superseded by `lib/homease_app.dart`. The complete modular multi-file project (11 passing tests, 4 UML PNG/SVG exports, screenshots, proposal and blueprint documents) is distributed as the companion review ZIP.
+- **UML use case sources (PlantUML):** `docs/use-cases/*.puml`
+  - `homease-system-overview.puml`, `customer-use-cases.puml`, `provider-use-cases.puml`, `admin-use-cases.puml`
+  - Render with `bash docs/use-cases/render-diagrams.sh` (uses `java -Djava.awt.headless=true -jar plantuml.jar`).
+- **Context for AI coding agents (e.g. Grok Build):** `AGENTS.md` and `docs/PROJECT_CONTEXT.md`.
 
-Because the GitHub upload connector used here is text-only, this branch contains text source files while the **complete review ZIP** contains platform scaffolding (`android/`), rendered diagram SVG/PNG exports, proposal PDF, blueprint HTML, and screenshots.
-
-To run the branch directly, regenerate local platform scaffolding without overwriting your `lib/`, `test/`, or `pubspec.yaml` (restore `flutter_riverpod` in `pubspec.yaml` if it is regenerated):
+## Run and verify
 
 ```bash
-flutter create --project-name homease --platforms=android,web .
 flutter pub get
 flutter analyze
 flutter test
-```
-
-Or extract the full review ZIP and run immediately.
-
-## Run targets
-
-```bash
-flutter run -t lib/main_mobile.dart
+flutter run -t lib/main_mobile.dart -d chrome
 flutter run -t lib/main_admin.dart -d chrome
-flutter build web -t lib/main_mobile.dart
-flutter build web -t lib/main_admin.dart
 ```
 
-## UML sources (`docs/use-cases/`)
+## Scope notes
 
-Four files: system overview, customer, service provider, and administrator. They use actors, a system boundary, and include/extend relationships—not screens, tables, or statuses as use cases. Render locally:
-
-```bash
-PLANTUML_JAR=/path/to/plantuml.jar bash docs/use-cases/render-diagrams.sh
-```
-
-The review ZIP contains validated SVG and PNG files.
-
-## Prototype coverage
-
-Public verified-only discovery, filters/sorting, separate login and registration, booking snapshots, timeline, five statuses, overlap error, Accepted-only contact data, reviews and moderation, issues, notifications, provider offerings/profile/verification/no-show, and admin dashboard/verification/categories/users/bookings/reviews/issues screens.
-
-## Verification
-
-Verified locally with Flutter 3.50.4 / Dart 3.14.4: `flutter analyze` passed with no issues, all 11 tests passed, and mobile and admin web builds succeeded.
-
-See `AGENTS.md` and `docs/PROJECT_CONTEXT.md` for rules and future Supabase boundaries. Never commit `service_role` keys or real identity documents.
+- Uses **mock in-memory data only** — Supabase Auth/PostgreSQL/Storage/RLS are not wired up yet.
+- Five booking statuses only: Pending, Accepted, Rejected, Completed, Cancelled. No-show is a separate flag, never a status.
+- Only Accepted bookings block overlapping time ranges for the same provider.
+- Provider sees customer address/phone only while a booking is Accepted.
+- Cancellation requires a non-empty reason. Reviews require own Completed booking, one per booking.
+- Verification approval/rejection requires confirmed deletion of the identity document.
+- Never commit `service_role` keys, `.env`, real identity documents, or real customer PII.
