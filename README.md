@@ -1,3 +1,4 @@
 # homease
 Homease is a Final Year Project that simplifies how people discover and book household services such as plumbing, electrical work, AC maintenance, and cleaning. Customers can compare verified providers by category, area, price, and rating; submit booking requests; track status timelines; and review completed services. Service providers can manage their professional profiles, offerings, prices, durations, service areas, and incoming bookings.
+
 The project uses Flutter and Dart for the Android mobile app, Flutter Web for the admin portal, and Supabase for authentication, PostgreSQL storage, file storage, Row Level Security, and booking logic. It emphasizes privacy, role-based access, verified-provider listings, duration-based prevention of overlapping accepted bookings, review moderation, and transparent booking history. Payment is handled as cash on service, while the initial service region is Islamabad and Rawalpindi.
