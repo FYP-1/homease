@@ -1,0 +1,49 @@
+@startuml
+!pragma layout smetana
+skinparam shadowing false
+skinparam roundcorner 18
+skinparam usecaseBackgroundColor #F4F8F7
+skinparam usecaseBorderColor #0F6B5F
+skinparam arrowColor #52625E
+skinparam actorBorderColor #172521
+title Homease — System Use Case Overview (Committed Baseline)
+left to right direction
+
+actor Guest
+actor Customer
+actor "Service Provider" as Provider
+actor Admin
+
+rectangle "Homease System" {
+  usecase "Browse & compare\nverified providers" as UC_Discover
+  usecase "Register, log in & log out" as UC_Auth
+  usecase "Request, track & cancel\nown bookings" as UC_Booking
+  usecase "Review completed bookings\n& report issues" as UC_Feedback
+  usecase "View in-app notifications" as UC_Notify
+  usecase "Manage professional\nprofile & offerings" as UC_Profile
+  usecase "Submit identity verification" as UC_SubmitVerify
+  usecase "Respond to & fulfill\nassigned bookings" as UC_Fulfill
+  usecase "Record customer no-show" as UC_NoShow
+  usecase "Verify or reject\nprovider applications" as UC_AdminVerify
+  usecase "Manage categories, users\n& repeat-offender suspensions" as UC_Manage
+  usecase "Monitor & moderate\nbookings, reviews and issues" as UC_AdminOps
+  usecase "View platform analytics" as UC_Stats
+}
+Guest --> UC_Discover
+Guest --> UC_Auth
+Customer --> UC_Auth
+Customer --> UC_Discover
+Customer --> UC_Booking
+Customer --> UC_Feedback
+Customer --> UC_Notify
+Provider --> UC_Auth
+Provider --> UC_Profile
+Provider --> UC_SubmitVerify
+Provider --> UC_Fulfill
+Provider --> UC_NoShow
+Provider --> UC_Notify
+Admin --> UC_AdminVerify
+Admin --> UC_Manage
+Admin --> UC_AdminOps
+Admin --> UC_Stats
+@enduml

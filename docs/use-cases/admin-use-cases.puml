@@ -1,0 +1,47 @@
+@startuml
+!pragma layout smetana
+skinparam shadowing false
+skinparam roundcorner 18
+skinparam usecaseBackgroundColor #F4F8F7
+skinparam usecaseBorderColor #0F6B5F
+skinparam arrowColor #52625E
+skinparam actorBorderColor #172521
+title Administrator Use Cases — Web Portal
+left to right direction
+
+actor Admin
+actor "Private Storage" as Storage
+
+rectangle "Homease Admin Portal" {
+  usecase "Authenticate as admin" as UC_Auth
+  usecase "Open verification queue" as UC_Queue
+  usecase "Review private\nidentity document" as UC_ReadDoc
+  usecase "Delete identity document" as UC_Delete
+  usecase "Approve provider" as UC_Approve
+  usecase "Reject provider" as UC_Reject
+  usecase "Manage categories" as UC_Categories
+  usecase "Oversee users & providers" as UC_Users
+  usecase "Review strikes & suspend\nrepeat offenders" as UC_Suspend
+  usecase "Monitor bookings & timelines" as UC_Monitor
+  usecase "Moderate reviews" as UC_Reviews
+  usecase "Resolve issue with note" as UC_Resolve
+  usecase "View 2–3 analytics charts" as UC_Stats
+}
+Admin --> UC_Auth
+Admin --> UC_Queue
+Admin --> UC_Approve
+Admin --> UC_Reject
+Admin --> UC_Categories
+Admin --> UC_Users
+Admin --> UC_Suspend
+Admin --> UC_Monitor
+Admin --> UC_Reviews
+Admin --> UC_Resolve
+Admin --> UC_Stats
+Storage --> UC_ReadDoc
+Storage --> UC_Delete
+UC_Approve ..> UC_ReadDoc : <<include>>
+UC_Approve ..> UC_Delete : <<include>>\n[deletion confirmed]
+UC_Reject ..> UC_ReadDoc : <<include>>
+UC_Reject ..> UC_Delete : <<include>>\n[deletion confirmed]
+@enduml

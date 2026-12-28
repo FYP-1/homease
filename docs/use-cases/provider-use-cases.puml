@@ -1,0 +1,44 @@
+@startuml
+!pragma layout smetana
+skinparam shadowing false
+skinparam roundcorner 18
+skinparam usecaseBackgroundColor #F4F8F7
+skinparam usecaseBorderColor #0F6B5F
+skinparam arrowColor #52625E
+skinparam actorBorderColor #172521
+title Service Provider Use Cases — Mobile Application
+left to right direction
+
+actor Provider
+
+rectangle "Homease Provider System" {
+  usecase "Register, log in & log out" as UC_Auth
+  usecase "Manage profile &\nservice areas" as UC_Profile
+  usecase "Manage offerings, prices\n& estimated durations" as UC_Offerings
+  usecase "Consent & submit one\nidentity-document image" as UC_Upload
+  usecase "Track verification status" as UC_TrackVerify
+  usecase "View & respond to\nbooking requests" as UC_Requests
+  usecase "Accept request\n(no overlap with Accepted)" as UC_Accept
+  usecase "Reject request" as UC_Reject
+  usecase "View contact details\nduring Accepted" as UC_Contact
+  usecase "Mark booking Completed" as UC_Complete
+  usecase "Cancel assigned booking\nwith reason" as UC_Cancel
+  usecase "Record customer no-show\n(one strike, separate flag)" as UC_NoShow
+  usecase "View timeline &\nin-app notifications" as UC_History
+}
+Provider --> UC_Auth
+Provider --> UC_Profile
+Provider --> UC_Offerings
+Provider --> UC_Upload
+Provider --> UC_TrackVerify
+Provider --> UC_Requests
+Provider --> UC_Accept
+Provider --> UC_Reject
+Provider --> UC_Complete
+Provider --> UC_Cancel
+Provider --> UC_NoShow
+Provider --> UC_History
+Provider --> UC_Contact
+UC_Accept ..> UC_Requests : <<extend>>\n[Pending & no overlap]
+UC_Reject ..> UC_Requests : <<extend>>\n[Pending]
+@enduml
