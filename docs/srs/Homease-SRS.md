@@ -4,7 +4,7 @@
 
 **Course:** CSSE4183 – Final Year Project
 
-**Version:** 1.0
+**Version:** 1.2
 
 **Prepared by:** Saif Haider Khan / R1F23UBSCS066, Talha Rehan / R1F23UBSCS116
 
@@ -22,6 +22,7 @@ Based on IEEE 830 and the course SRS template.
 | --- | --- | --- | --- |
 | 1.0 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Initial complete SRS from the finalized proposal |
 | 1.1 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added the context diagram and use-case diagrams required by the SRS template |
+| 1.2 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Corrected review defects: diagram labels, UC-02 actors, FR-27 cross-reference, hidden-offering rule, Cancelled wording, version number, and the Section 3 format claim |
 
 ---
 
@@ -167,7 +168,7 @@ One account has one role. The public apps cannot create an admin. The first admi
 
 ## 3. System features (functional requirements)
 
-Each feature lists its requirements. Each requirement states actor, trigger, main flow, result, and acceptance criteria.
+Each feature lists its requirements in a table. The blocks under a table give actor, trigger, main flow, result, and acceptance criteria where a flow is needed. A table row is the requirement when no block follows.
 
 ### 3.1 Accounts and access
 
@@ -249,7 +250,7 @@ Description and priority: Provider setup and admin verification. Priority: High.
 | --- | --- |
 | FR-11 | The system shall let a provider edit photo, description, experience, offerings, and coverage. |
 | FR-12 | The system shall require each offering to have one fixed price in whole PKR greater than zero, and a duration from 30 minutes to 8 hours in 30-minute steps. |
-| FR-13 | The system shall let a provider hide or edit an offering, and shall keep the price and duration already copied onto existing bookings. |
+| FR-13 | The system shall let a provider hide or edit an offering. A hidden offering shall not appear in public search or on the public profile, and shall not be chosen for a new booking. Existing bookings shall keep the price and duration already copied onto them. |
 | FR-14 | The system shall let an unverified provider log in and prepare a profile, and shall keep that provider out of public search until approval. |
 | FR-15 | The system shall accept one CNIC front image after a consent notice, store it privately, and let only the admin open it. |
 | FR-16 | The system shall let the admin approve or reject verification, then delete the image by a server-side step, and keep only verified status, date, and admin ID. |
@@ -295,15 +296,15 @@ Description and priority: Public discovery of verified providers. Priority: High
 | --- | --- |
 | FR-18 | The system shall let anyone search verified providers by service type and area. |
 | FR-19 | The system shall sort results by the lowest visible matching offering price for the searched type, or by average rating. |
-| FR-20 | The system shall show a provider profile with offerings, fixed prices, ratings, visible reviews, verified badge, average rating, and completed jobs. |
+| FR-20 | The system shall show a provider profile with visible offerings, fixed prices, ratings, visible reviews, verified badge, average rating, and completed jobs. |
 
 **FR-18 Search**
 
 - Actor: Public visitor, customer, provider, admin
 - Trigger: The user chooses a service type and an area
-- Main flow: The system lists verified providers who offer that type and cover that area.
+- Main flow: The system lists verified providers who have a visible offering of that type and cover that area.
 - Result: Matching verified providers are shown.
-- Acceptance: Unverified providers do not appear. Area and type must come from the allowed lists.
+- Acceptance: Unverified providers do not appear. A provider whose only matching offering is hidden does not appear for that type. Area and type must come from the allowed lists.
 
 **FR-19 Sort**
 
@@ -317,9 +318,9 @@ Description and priority: Public discovery of verified providers. Priority: High
 
 - Actor: Same as search
 - Trigger: The user opens a verified provider
-- Main flow: The system shows offerings, fixed prices, visible reviews, verified badge, average rating, and completed-job count. Completed jobs means the number of bookings with status Completed.
+- Main flow: The system shows visible offerings, fixed prices, visible reviews, verified badge, average rating, and completed-job count. Completed jobs means the number of bookings with status Completed.
 - Result: The user can compare providers.
-- Acceptance: Hidden reviews are not shown. Private customer data is not shown.
+- Acceptance: Hidden offerings are not shown. Hidden reviews are not shown. Private customer data is not shown.
 
 ### 3.5 Booking request
 
@@ -364,7 +365,7 @@ Description and priority: Status changes, Pending privacy, timeline, and overlap
 | ID | Requirement |
 | --- | --- |
 | FR-26 | The system shall use only the five statuses Pending, Accepted, Rejected, Completed, and Cancelled. |
-| FR-27 | The system shall allow only the transitions in the booking status table in Section 4.3. |
+| FR-27 | The system shall allow only the transitions in the booking status table in Section 3.6. |
 | FR-28 | The system shall show the assigned provider, while Pending, only the customer’s full name, service, date, time, area, and notes. |
 | FR-29 | The system shall show full address and phone to that provider only after Accept. |
 | FR-30 | The system shall let the assigned provider accept or reject a Pending booking. |
@@ -383,7 +384,7 @@ Description and priority: Status changes, Pending privacy, timeline, and overlap
 | Accepted | Provider | Pending | Occupies the calendar. Full address and phone become visible to that provider. |
 | Rejected | Provider | Pending | Terminal. The customer may send a new request later. |
 | Completed | Provider | Accepted, after the start time | Terminal for status. The customer may then review. |
-| Cancelled | Customer or provider | Pending or Accepted | Requires a reason. Terminal. A provider no-show mark also sets Cancelled. |
+| Cancelled | Customer or provider | Pending or Accepted | Requires a reason. Terminal. A provider mark of a customer no-show also sets Cancelled. |
 
 **FR-28 and FR-29 Pending privacy**
 
@@ -586,7 +587,7 @@ The use-case table lists the same main flows.
 | ID | Use case | Actor |
 | --- | --- | --- |
 | UC-01 | Register and log in | Visitor, customer, provider, admin |
-| UC-02 | Search and view a provider | Public visitor, customer |
+| UC-02 | Search and view a provider | Public visitor, customer, provider, admin |
 | UC-03 | Manage provider profile and verification | Provider, admin |
 | UC-04 | Request a booking | Customer |
 | UC-05 | Accept or reject a booking | Provider |
@@ -609,7 +610,7 @@ The use-case table lists the same main flows.
 | Main Flow | 1. Visitor registers as customer or provider with name, email, password, and phone. 2. User logs in with email and password. 3. System opens the role’s home. 4. User may log out. |
 | Alternate Flow | Customer or provider requests a password reset by email. |
 | Post-condition | The user is signed in or signed out. |
-| Exceptions | Invalid credentials are rejected. Public registration cannot create an admin. |
+| Exceptions | Invalid credentials are rejected. Public registration cannot create an admin. The admin logs in and does not register in the app. |
 
 **UC-02 Search and view a provider**
 
@@ -617,12 +618,12 @@ The use-case table lists the same main flows.
 | --- | --- |
 | Use Case ID | UC-02 |
 | Name | Search and view a provider |
-| Actor | Public visitor or customer |
+| Actor | Public visitor, customer, provider, or admin |
 | Pre-condition | At least one verified provider exists |
-| Main Flow | 1. User chooses service type and area. 2. User sorts by price or rating. 3. System lists matching verified providers. 4. User opens a profile and sees offerings, prices, ratings, and visible reviews. |
+| Main Flow | 1. User chooses service type and area. 2. User sorts by price or rating. 3. System lists matching verified providers. 4. User opens a profile and sees visible offerings, prices, ratings, and visible reviews. |
 | Alternate Flow | No match: the system shows an empty result. |
 | Post-condition | The user has compared providers. |
-| Exceptions | Unverified providers are not listed. |
+| Exceptions | Unverified providers are not listed. Hidden offerings are not listed. |
 
 **UC-03 Manage provider profile and verification**
 
@@ -745,8 +746,8 @@ The interface language shall be English. Screen layouts, wireframes, and mockups
 | Register | Visitor | Name, email, password, phone, role customer or provider |
 | Log in | All roles | Email and password |
 | Password reset | Customer, provider | Email reset |
-| Search | Public, customer | Service type, area, sort by price or rating |
-| Provider profile | Public, customer | Offerings, prices, ratings, visible reviews, trust indicators |
+| Search | Public, customer, provider, admin | Service type, area, sort by price or rating |
+| Provider profile | Public, customer, provider, admin | Visible offerings, prices, ratings, visible reviews, trust indicators |
 | Provider profile edit | Provider | Photo, description, experience, coverage |
 | Offerings | Provider | Service type, fixed price, duration, hide or edit |
 | CNIC upload | Provider | Consent notice and one image |
