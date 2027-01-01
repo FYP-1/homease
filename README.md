@@ -40,6 +40,7 @@ The first-version proposal is finalized. It is the requirements baseline for the
 | Software Requirements Specification (Markdown) | [`docs/srs/Homease-SRS.md`](docs/srs/Homease-SRS.md) |
 | Software Design Document (PDF) | [`docs/sdd/Homease-SDD.pdf`](docs/sdd/Homease-SDD.pdf) |
 | Software Design Document (Markdown) | [`docs/sdd/Homease-SDD.md`](docs/sdd/Homease-SDD.md) |
+| Screen designs | [`docs/screens/`](docs/screens/) |
 
 `main` currently holds the project documentation. Application source is added in later increments. A Flutter mock-data prototype exists on `feature/frontend-usecase-blueprint` and is not the booking-rule baseline.
 

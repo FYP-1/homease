@@ -4,7 +4,7 @@
 
 **Course:** CSSE4183 – Final Year Project
 
-**Version:** 1.2
+**Version:** 1.3
 
 **Prepared by:** Saif Haider Khan / R1F23UBSCS066, Talha Rehan / R1F23UBSCS116
 
@@ -12,7 +12,7 @@
 
 **Date:** 01/01/2027
 
-**Status:** SRS draft for review. Requirements are taken from the finalized first-version proposal. Context and use-case diagrams are included. Screen designs are not included in this draft.
+**Status:** SRS draft for review. Requirements are taken from the finalized first-version proposal. Context and use-case diagrams are included. Screen designs are included in Section 5.1. Requirements remain those of version 1.2.
 
 Based on IEEE 830 and the course SRS template.
 
@@ -23,6 +23,7 @@ Based on IEEE 830 and the course SRS template.
 | 1.0 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Initial complete SRS from the finalized proposal |
 | 1.1 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added the context diagram and use-case diagrams required by the SRS template |
 | 1.2 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Corrected review defects: diagram labels, UC-02 actors, FR-27 cross-reference, hidden-offering rule, Cancelled wording, version number, and the Section 3 format claim |
+| 1.3 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added the screen designs required in Section 5.1. Functional requirements are unchanged from version 1.2. |
 
 ---
 
@@ -739,7 +740,7 @@ See Section 3.6. That table is the required lifecycle.
 
 ### 5.1 User interfaces
 
-The interface language shall be English. Screen layouts, wireframes, and mockups are deferred. The supervisor asked for each screen design in the SRS; those designs will be added to this section after they are made. This draft names the required screens and the information each screen must handle.
+The interface language shall be English. The supervisor asked for each screen design in the SRS. The designs below use the SDD screen inventory. They do not add features. Demonstration names and prices are sample content. Customer and provider screens are Android phone layouts. Admin screens are desktop browser layouts.
 
 | Screen | Actor | Required information and actions |
 | --- | --- | --- |
@@ -764,6 +765,68 @@ The interface language shall be English. Screen layouts, wireframes, and mockups
 | Admin bookings | Admin | Monitor bookings; no status change |
 | Admin reviews and issues | Admin | Hide or unhide reviews; resolution notes |
 | Admin charts | Admin | Bookings by status, providers by verification state, hidden reviews |
+
+The screen designs follow. Canonical image files are in `docs/screens/`.
+
+![Register](../screens/01-register.png)
+
+![Log in](../screens/02-login.png)
+
+![Password reset](../screens/03-password-reset.png)
+
+![Search](../screens/04-search.png)
+
+![Search empty](../screens/04-search-empty.png)
+
+![Search loading](../screens/04-search-loading.png)
+
+![Search error](../screens/04-search-error.png)
+
+![Provider profile](../screens/05-provider-profile.png)
+
+![Provider profile edit](../screens/06-provider-edit.png)
+
+![Offerings](../screens/07-offerings.png)
+
+![CNIC upload](../screens/08-cnic-upload.png)
+
+![Booking request](../screens/09-booking-request.png)
+
+![Booking list](../screens/10-booking-list.png)
+
+![Booking Pending](../screens/10-booking-pending.png)
+
+![Booking Accepted](../screens/10-booking-accepted.png)
+
+![Provider requests](../screens/11-provider-requests.png)
+
+![Provider requests empty](../screens/11-provider-requests-empty.png)
+
+![Provider Pending actions](../screens/11-provider-actions.png)
+
+![Provider Accepted actions](../screens/11-provider-accepted-actions.png)
+
+![Review](../screens/12-review.png)
+
+![Issue report](../screens/13-issue-report.png)
+
+![Notifications](../screens/14-notifications.png)
+
+![Notifications empty](../screens/14-notifications-empty.png)
+
+![Admin login](../screens/15-admin-login.png)
+
+![Admin users](../screens/16-admin-users.png)
+
+![Admin verification](../screens/17-admin-verification.png)
+
+![Admin service types](../screens/18-admin-types.png)
+
+![Admin bookings](../screens/19-admin-bookings.png)
+
+![Admin reviews and issues](../screens/20-admin-reviews.png)
+
+![Admin charts](../screens/21-admin-charts.png)
 
 ### 5.2 Hardware interfaces
 
@@ -846,7 +909,7 @@ The proposal does not freeze a page-load time or an uptime percentage. Those num
 - Server-side mechanism that deletes the identity image
 - Access-policy design
 - Booking state diagram drawing
-- Screen inventory drawings, wireframes, mockups, and navigation flow
+- Screen inventory drawings, wireframes, mockups, and navigation flow. Screen designs are now in Section 5.1.
 - Flutter Web hosting and demo-day wake-up check
 
 ### Deferred to the test plan
