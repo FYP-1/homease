@@ -36,6 +36,8 @@ The first-version proposal is finalized. It is the requirements baseline for the
 | Final project proposal (Markdown) | [`docs/proposal/Homease-Project-Proposal-Final.md`](docs/proposal/Homease-Project-Proposal-Final.md) |
 | First-version scope freeze (PDF) | [`docs/proposal/Homease-V1-Scope-Freeze.pdf`](docs/proposal/Homease-V1-Scope-Freeze.pdf) |
 | First-version scope freeze (Markdown) | [`docs/proposal/Homease-V1-Scope-Freeze.md`](docs/proposal/Homease-V1-Scope-Freeze.md) |
+| Software Requirements Specification (PDF) | [`docs/srs/Homease-SRS.pdf`](docs/srs/Homease-SRS.pdf) |
+| Software Requirements Specification (Markdown) | [`docs/srs/Homease-SRS.md`](docs/srs/Homease-SRS.md) |
 
 `main` currently holds the project documentation. Application source is added in later increments. A Flutter mock-data prototype exists on `feature/frontend-usecase-blueprint` and is not the booking-rule baseline.
 

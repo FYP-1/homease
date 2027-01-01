@@ -14,4 +14,11 @@ The finalized first-version proposal is the source for the SRS.
 - [Homease-V1-Scope-Freeze.pdf](proposal/Homease-V1-Scope-Freeze.pdf)
 - [Homease-V1-Scope-Freeze.md](proposal/Homease-V1-Scope-Freeze.md)
 
-Later deliverables, including the SRS and SDD, should be added here as they are completed.
+## SRS
+
+The Software Requirements Specification is the requirements baseline for design and testing. Screen designs are not in this draft.
+
+- [Homease-SRS.pdf](srs/Homease-SRS.pdf)
+- [Homease-SRS.md](srs/Homease-SRS.md)
+
+Later deliverables, including the SDD, should be added here as they are completed.
