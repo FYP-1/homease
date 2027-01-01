@@ -7,18 +7,24 @@
 </head>
 <body>
 <main class="phone">
-<div class="top"><div class="brand">Homease</div><div class="brand"></div><div></div></div>
+<header class="hero compact">
+<div class="hero-top"><div class="brand">Homease</div></div>
+<p class="hello">New account</p>
 <h1>Create an account</h1>
 <p class="muted">Register as a customer or a provider. One account has one role.</p>
+</header>
+<div class="auth-wrap">
 <div class="card">
 <label>Full name</label><input value="Sana Malik">
 <label>Email</label><input value="sana.malik@example.com">
 <label>Password</label><input type="password" value="password">
 <label>Phone</label><input value="0300 1234567">
-<label>Role</label><select><option>Customer</option><option>Provider</option></select>
+<label>Role</label>
+<div class="role"><button class="on" type="button">Customer</button><button type="button">Provider</button></div>
 <button class="btn">Create account</button>
 </div>
-
+<p class="sample">Demonstration names are sample content.</p>
+</div>
 </main>
 </body>
 </html>

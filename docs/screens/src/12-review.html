@@ -7,14 +7,26 @@
 </head>
 <body>
 <main class="phone">
-<div class="top"><button class="icon-btn" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Review</div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<header class="hero compact">
+<div class="hero-top"><button class="icon-btn" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Review</div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<p class="hello">Completed job</p>
 <h1>Review this job</h1>
+</header>
+<div class="body">
 <div class="card">
-<label>Rating</label><select><option>5</option><option>4</option><option>3</option><option>2</option><option>1</option></select>
+<p class="muted">Ayesha Rahman · Standard clean</p>
+<label>Rating</label>
+<div class="stars-row" role="radiogroup" aria-label="Rating 1 to 5">
+<button class="star-btn on" type="button" aria-label="1"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 6.4H21l-5.2 4 2 6.6L12 16.8 6.2 20l2-6.6L3 9.4h6.4z"/></svg></button>
+<button class="star-btn on" type="button" aria-label="2"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 6.4H21l-5.2 4 2 6.6L12 16.8 6.2 20l2-6.6L3 9.4h6.4z"/></svg></button>
+<button class="star-btn on" type="button" aria-label="3"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 6.4H21l-5.2 4 2 6.6L12 16.8 6.2 20l2-6.6L3 9.4h6.4z"/></svg></button>
+<button class="star-btn on" type="button" aria-label="4"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 6.4H21l-5.2 4 2 6.6L12 16.8 6.2 20l2-6.6L3 9.4h6.4z"/></svg></button>
+<button class="star-btn on" type="button" aria-label="5, selected"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 6.4H21l-5.2 4 2 6.6L12 16.8 6.2 20l2-6.6L3 9.4h6.4z"/></svg></button>
+</div>
 <label>Comment, optional</label><textarea>Arrived on time.</textarea>
 <button class="btn">Submit review</button>
 </div>
-
+</div>
 </main>
 </body>
 </html>
