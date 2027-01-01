@@ -4,7 +4,7 @@
 
 **Course:** CSSE4183 – Final Year Project
 
-**Version:** 1.1
+**Version:** 1.2
 
 **Prepared by:** Saif Haider Khan / R1F23UBSCS066, Talha Rehan / R1F23UBSCS116
 
@@ -22,6 +22,7 @@ Based on the course SDD template, Template 3.
 | --- | --- | --- | --- |
 | 1.0 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Initial SDD from accepted SRS version 1.2 |
 | 1.1 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added screen designs in Section 5.2. Design requirements are unchanged from version 1.0. |
+| 1.2 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Redesigned Section 5.2 mockups. Design requirements are unchanged from version 1.0. |
 
 ---
 
@@ -289,7 +290,7 @@ The inventory follows SRS section 5.1. Layouts are not designed in this draft.
 
 ### 5.2 Wireframes / mockups
 
-The screen designs below match the inventory in Section 5.1. They use one visual system: 8-point spacing, glass panels, and real Homease content. They do not add features. Demonstration names and prices are sample content. Empty, loading, error, Pending, and Accepted states are included where they change the task. Canonical image files are in `docs/screens/`.
+The screen designs below match the inventory in Section 5.1. They use one visual system: 8-point spacing, a mint page ground, forest-green headers, solid white rounded cards, an orange accent for selected states, and real Homease content. They do not add features. Demonstration names and prices are sample content. Empty, loading, error, Pending, and Accepted states are included where they change the task. Canonical image files are in `docs/screens/`.
 
 ![Register](../screens/01-register.png)
 

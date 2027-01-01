@@ -4,7 +4,7 @@
 
 **Course:** CSSE4183 – Final Year Project
 
-**Version:** 1.3
+**Version:** 1.4
 
 **Prepared by:** Saif Haider Khan / R1F23UBSCS066, Talha Rehan / R1F23UBSCS116
 
@@ -24,6 +24,7 @@ Based on IEEE 830 and the course SRS template.
 | 1.1 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added the context diagram and use-case diagrams required by the SRS template |
 | 1.2 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Corrected review defects: diagram labels, UC-02 actors, FR-27 cross-reference, hidden-offering rule, Cancelled wording, version number, and the Section 3 format claim |
 | 1.3 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added the screen designs required in Section 5.1. Functional requirements are unchanged from version 1.2. |
+| 1.4 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Redesigned Section 5.1 screen mockups. Functional requirements are unchanged from version 1.2. |
 
 ---
 
@@ -740,7 +741,7 @@ See Section 3.6. That table is the required lifecycle.
 
 ### 5.1 User interfaces
 
-The interface language shall be English. The supervisor asked for each screen design in the SRS. The designs below use the SDD screen inventory. They do not add features. Demonstration names and prices are sample content. Customer and provider screens are Android phone layouts. Admin screens are desktop browser layouts.
+The interface language shall be English. The supervisor asked for each screen design in the SRS. The designs below use the SDD screen inventory. They do not add features. Demonstration names and prices are sample content. Customer and provider screens are Android phone layouts. Admin screens are desktop browser layouts. The visual system uses a mint page ground, forest-green headers, solid white rounded cards, and an orange accent for selected states. Search shows area, a pill search field, four category tiles, sort, and scanable provider cards.
 
 | Screen | Actor | Required information and actions |
 | --- | --- | --- |
