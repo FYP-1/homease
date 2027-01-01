@@ -1,0 +1,17 @@
+# Homease documentation
+
+This folder holds the project documents that match the current baseline.
+
+## Proposal
+
+The finalized first-version proposal is the source for the SRS.
+
+- [Homease-Project-Proposal-Final.pdf](proposal/Homease-Project-Proposal-Final.pdf)
+- [Homease-Project-Proposal-Final.md](proposal/Homease-Project-Proposal-Final.md)
+
+## Scope freeze
+
+- [Homease-V1-Scope-Freeze.pdf](proposal/Homease-V1-Scope-Freeze.pdf)
+- [Homease-V1-Scope-Freeze.md](proposal/Homease-V1-Scope-Freeze.md)
+
+Later deliverables, including the SRS and SDD, should be added here as they are completed.
