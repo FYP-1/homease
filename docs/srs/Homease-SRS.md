@@ -12,7 +12,7 @@
 
 **Date:** 01/01/2027
 
-**Status:** First complete SRS draft for review. Requirements are taken from the finalized first-version proposal. Screen designs are not included in this draft.
+**Status:** SRS draft for review. Requirements are taken from the finalized first-version proposal. Context and use-case diagrams are included. Screen designs are not included in this draft.
 
 Based on IEEE 830 and the course SRS template.
 
@@ -21,6 +21,7 @@ Based on IEEE 830 and the course SRS template.
 | Version | Date | Author | Description |
 | --- | --- | --- | --- |
 | 1.0 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Initial complete SRS from the finalized proposal |
+| 1.1 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added the context diagram and use-case diagrams required by the SRS template |
 
 ---
 
@@ -104,7 +105,9 @@ The system boundary is:
 
 A visitor who is not logged in may read the public catalogue. Booking, provider work, and admin work require login.
 
-A context diagram, architecture diagram, ERD, and screen designs are deferred to the SDD. This SRS names the required screens and the data each screen must handle. It does not design those screens.
+The context diagram below shows Homease as one system and the four actors who interact with it. Architecture, ERD, and screen designs remain deferred to the SDD. This SRS names the required screens and the data each screen must handle. It does not design those screens.
+
+![Homease context diagram](context-diagram.png)
 
 ### 2.2 Product functions
 
@@ -568,7 +571,17 @@ The permission test shall run this matrix, including calls made with another use
 
 ### 4.1 Use case diagram
 
-A use-case diagram is deferred to the SDD drawing set if the supervisor wants a figure. The use cases below are the required main flows.
+The diagrams below use only the frozen actors and UC-01 to UC-10. A public-visitor diagram is included because a visitor can register and search without logging in.
+
+![Public visitor use cases](usecase-visitor.png)
+
+![Customer use cases](usecase-customer.png)
+
+![Provider use cases](usecase-provider.png)
+
+![Administrator use cases](usecase-admin.png)
+
+The use-case table lists the same main flows.
 
 | ID | Use case | Actor |
 | --- | --- | --- |
