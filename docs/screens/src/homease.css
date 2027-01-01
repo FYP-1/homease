@@ -1,0 +1,158 @@
+:root {
+  --bg: #e4eeef;
+  --glow: #c5ddd9;
+  --ink: #142126;
+  --muted: #3a4e55;
+  --primary: #0d5f5c;
+  --on-primary: #ffffff;
+  --cta: #9a4524;
+  --glass: rgba(255, 255, 255, 0.78);
+  --border: rgba(20, 33, 38, 0.14);
+  --pending: #8a5a12;
+  --danger: #9b2c2c;
+  --ok: #0d5f5c;
+}
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: "Segoe UI", sans-serif;
+  color: var(--ink);
+  background:
+    radial-gradient(480px 280px at 20% 0%, var(--glow), transparent 70%),
+    var(--bg);
+  min-height: 100vh;
+}
+html, body { overflow-x: hidden; }
+.phone {
+  width: 390px;
+  min-height: 844px;
+  margin: 0;
+  padding: 16px 16px 24px;
+}
+.desktop {
+  width: 1280px;
+  min-height: 800px;
+  margin: 0 auto;
+  padding: 24px;
+}
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 48px;
+  margin-bottom: 16px;
+}
+.brand { font-size: 20px; font-weight: 650; letter-spacing: -0.02em; }
+.icon-btn, .btn, .chip, .nav a, input, select, textarea { font: inherit; }
+.icon-btn {
+  width: 48px; height: 48px; border: 1px solid var(--border);
+  border-radius: 16px; background: var(--glass); color: var(--ink);
+  display: grid; place-items: center;
+}
+h1 { font-size: 24px; line-height: 1.25; margin: 0 0 8px; }
+h2 { font-size: 20px; line-height: 1.3; margin: 0 0 8px; }
+p { margin: 0 0 16px; font-size: 16px; line-height: 1.5; }
+.muted { color: var(--muted); font-size: 14px; }
+.card {
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 8px 24px rgba(20, 33, 38, 0.06);
+}
+label { display: block; font-size: 14px; margin: 0 0 8px; }
+input, select, textarea {
+  width: 100%;
+  min-height: 48px;
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 0 16px;
+  background: #fff;
+  color: var(--ink);
+  margin-bottom: 16px;
+}
+textarea { min-height: 96px; padding: 16px; resize: none; }
+.btn {
+  width: 100%;
+  min-height: 48px;
+  border: 0;
+  border-radius: 16px;
+  background: var(--primary);
+  color: var(--on-primary);
+  font-weight: 650;
+}
+.btn.secondary {
+  background: var(--glass);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+.btn.danger { background: var(--danger); }
+.row { display: flex; gap: 8px; }
+.row .btn { width: auto; flex: 1; }
+.chip {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  min-height: 32px;
+  padding: 0 12px;
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  background: #fff;
+  font-size: 14px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.row { min-width: 0; }
+.row > div { min-width: 0; }
+.chip.pending { color: var(--pending); }
+.chip.accepted, .chip.verified { color: var(--ok); }
+.chip.rejected, .chip.cancelled { color: var(--danger); }
+.nav {
+  display: flex;
+  gap: 8px;
+  margin-top: 16px;
+}
+.nav a {
+  flex: 1;
+  min-height: 48px;
+  display: grid;
+  place-items: center;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  font-size: 14px;
+}
+.price { font-variant-numeric: tabular-nums; font-weight: 650; }
+.skel {
+  height: 16px;
+  border-radius: 8px;
+  background: rgba(20, 33, 38, 0.08);
+  margin-bottom: 8px;
+}
+.admin {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  gap: 24px;
+}
+.side a {
+  display: flex;
+  align-items: center;
+  min-height: 48px;
+  padding: 0 16px;
+  margin-bottom: 8px;
+  border-radius: 16px;
+  text-decoration: none;
+  color: var(--ink);
+  background: var(--glass);
+  border: 1px solid var(--border);
+}
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 16px 8px; border-bottom: 1px solid var(--border); }
+.bars { display: grid; gap: 16px; }
+.bar { display: grid; grid-template-columns: 160px 1fr 48px; gap: 16px; align-items: center; }
+.track { height: 16px; background: rgba(20,33,38,0.08); border-radius: 8px; overflow: hidden; }
+.fill { height: 16px; background: var(--primary); }
+svg { width: 24px; height: 24px; stroke: currentColor; fill: none; stroke-width: 1.75; }

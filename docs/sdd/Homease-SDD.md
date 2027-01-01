@@ -4,7 +4,7 @@
 
 **Course:** CSSE4183 – Final Year Project
 
-**Version:** 1.0
+**Version:** 1.1
 
 **Prepared by:** Saif Haider Khan / R1F23UBSCS066, Talha Rehan / R1F23UBSCS116
 
@@ -12,7 +12,7 @@
 
 **Date:** 01/01/2027
 
-**Status:** SDD draft for review. Design is taken from SRS version 1.2. Wireframes and mockups are pending until the screen-design pass.
+**Status:** SDD draft for review. Design is taken from SRS version 1.2. Screen designs are included in Section 5.2. Architecture and data requirements remain those of version 1.0.
 
 Based on the course SDD template, Template 3.
 
@@ -21,6 +21,7 @@ Based on the course SDD template, Template 3.
 | Version | Date | Author | Description |
 | --- | --- | --- | --- |
 | 1.0 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Initial SDD from accepted SRS version 1.2 |
+| 1.1 | 01/01/2027 | Saif Haider Khan, Talha Rehan | Added screen designs in Section 5.2. Design requirements are unchanged from version 1.0. |
 
 ---
 
@@ -288,7 +289,67 @@ The inventory follows SRS section 5.1. Layouts are not designed in this draft.
 
 ### 5.2 Wireframes / mockups
 
-Wireframes and mockups are pending until the screen-design pass. The supervisor asked for each screen design in the SRS. Those drawings will be added later. This SDD does not invent layouts.
+The screen designs below match the inventory in Section 5.1. They use one visual system: 8-point spacing, glass panels, and real Homease content. They do not add features. Demonstration names and prices are sample content. Empty, loading, error, Pending, and Accepted states are included where they change the task. Canonical image files are in `docs/screens/`.
+
+![Register](../screens/01-register.png)
+
+![Log in](../screens/02-login.png)
+
+![Password reset](../screens/03-password-reset.png)
+
+![Search](../screens/04-search.png)
+
+![Search empty](../screens/04-search-empty.png)
+
+![Search loading](../screens/04-search-loading.png)
+
+![Search error](../screens/04-search-error.png)
+
+![Provider profile](../screens/05-provider-profile.png)
+
+![Provider profile edit](../screens/06-provider-edit.png)
+
+![Offerings](../screens/07-offerings.png)
+
+![CNIC upload](../screens/08-cnic-upload.png)
+
+![Booking request](../screens/09-booking-request.png)
+
+![Booking list](../screens/10-booking-list.png)
+
+![Booking Pending](../screens/10-booking-pending.png)
+
+![Booking Accepted](../screens/10-booking-accepted.png)
+
+![Provider requests](../screens/11-provider-requests.png)
+
+![Provider requests empty](../screens/11-provider-requests-empty.png)
+
+![Provider Pending actions](../screens/11-provider-actions.png)
+
+![Provider Accepted actions](../screens/11-provider-accepted-actions.png)
+
+![Review](../screens/12-review.png)
+
+![Issue report](../screens/13-issue-report.png)
+
+![Notifications](../screens/14-notifications.png)
+
+![Notifications empty](../screens/14-notifications-empty.png)
+
+![Admin login](../screens/15-admin-login.png)
+
+![Admin users](../screens/16-admin-users.png)
+
+![Admin verification](../screens/17-admin-verification.png)
+
+![Admin service types](../screens/18-admin-types.png)
+
+![Admin bookings](../screens/19-admin-bookings.png)
+
+![Admin reviews and issues](../screens/20-admin-reviews.png)
+
+![Admin charts](../screens/21-admin-charts.png)
 
 ### 5.3 Navigation flow
 
@@ -411,5 +472,5 @@ Rejected alternative: enforce the matrix only in Flutter. A direct API call woul
 | Access-policy design | Sections 6.2 and 7.4 |
 | Booking state diagram | Section 4.4 |
 | Screen inventory and navigation flow | Section 5 |
-| Wireframes and mockups | Pending, Section 5.2 |
+| Wireframes and mockups | Section 5.2 |
 | Flutter Web hosting and demo-day wake-up | Section 7.5 |
