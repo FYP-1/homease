@@ -7,18 +7,26 @@
 </head>
 <body>
 <main class="phone">
-<div class="top"><button class="icon-btn" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Booking</div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<header class="hero compact">
+<div class="hero-top"><button class="icon-btn" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Booking</div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<p class="hello">Ayesha Rahman</p>
+<h1>Standard clean</h1>
+<span class="chip pending">Pending</span>
+</header>
+<div class="body">
 <div class="card">
-<div class="row" style="justify-content:space-between"><h1>Standard clean</h1><span class="chip pending">Pending</span></div>
-<p class="muted">Ayesha Rahman · 02/01/2027 · 10:00 · F-7</p>
+<p class="muted">02/01/2027 · 10:00 · F-7</p>
 <p>Agreed price PKR 1,800. Address and phone stay hidden from the provider until Accept.</p>
+<p class="muted" style="margin:0">Cash on service.</p>
 </div>
 <div class="card">
 <h2>Timeline</h2>
-<p>09:12 · Request created as Pending</p>
+<ol class="timeline">
+<li><span class="dot"></span><div><strong>Pending</strong><div class="muted">09:12 · Request created</div></div></li>
+</ol>
 </div>
 <button class="btn secondary">Cancel booking</button>
-
+</div>
 </main>
 </body>
 </html>

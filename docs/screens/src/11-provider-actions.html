@@ -7,15 +7,22 @@
 </head>
 <body>
 <main class="phone">
-<div class="top"><button class="icon-btn" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Request</div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<header class="hero compact">
+<div class="hero-top"><button class="icon-btn" aria-label="Back"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button><div class="brand">Request</div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<p class="hello">Cleaning · F-7</p>
+<h1>Sana Malik</h1>
+<span class="chip pending">Pending</span>
+</header>
+<div class="body">
 <div class="card">
-<div class="row" style="justify-content:space-between"><h1>Sana Malik</h1><span class="chip pending">Pending</span></div>
-<p>Cleaning · 02/01/2027 · 10:00 · F-7</p>
+<p>02/01/2027 · 10:00 · F-7</p>
 <p class="muted">Notes: Please call on arrival.</p>
-<p class="muted">Full address and phone are hidden while this request is Pending.</p>
+<div class="redact"><svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.5"/><path d="M4 4l16 16"/></svg>Full address hidden while Pending</div>
+<div class="redact"><svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.5"/><path d="M4 4l16 16"/></svg>Phone hidden while Pending</div>
+<p class="muted" style="margin:8px 0 0">Accept to see the address and phone. Reject keeps them hidden.</p>
 </div>
 <div class="row"><button class="btn">Accept</button><button class="btn danger">Reject</button></div>
-
+</div>
 </main>
 </body>
 </html>

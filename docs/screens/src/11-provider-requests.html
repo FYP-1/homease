@@ -7,18 +7,23 @@
 </head>
 <body>
 <main class="phone">
-<div class="top"><div class="brand">Homease</div><div class="brand"></div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<header class="hero compact">
+<div class="hero-top"><div class="brand">Homease</div><button class="icon-btn" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg></button></div>
+<p class="hello">Provider</p>
 <h1>Incoming requests</h1>
-<div class="card">
-<div class="row" style="justify-content:space-between"><strong>Sana Malik</strong><span class="chip pending">Pending</span></div>
-<p class="muted">Cleaning · F-7 · 02/01/2027 · 10:00</p>
-<p class="muted">Address and phone hidden until Accept.</p>
+</header>
+<div class="body">
+<article class="card">
+<div class="row" style="justify-content:space-between;align-items:center"><strong>Sana Malik</strong><span class="chip pending">Pending</span></div>
+<p class="muted" style="margin:8px 0">Cleaning · F-7 · 02/01/2027 · 10:00</p>
+<div class="redact"><svg viewBox="0 0 24 24"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z"/><circle cx="12" cy="12" r="2.5"/><path d="M4 4l16 16"/></svg>Address and phone hidden until Accept.</div>
+</article>
+<article class="card">
+<div class="row" style="justify-content:space-between;align-items:center"><strong>Omar Shah</strong><span class="chip accepted">Accepted</span></div>
+<p class="muted" style="margin:8px 0 0">Cleaning · G-10 · 02/01/2027 · 14:00</p>
+</article>
 </div>
-<div class="card">
-<div class="row" style="justify-content:space-between"><strong>Omar Shah</strong><span class="chip accepted">Accepted</span></div>
-<p class="muted">Cleaning · G-10 · 02/01/2027 · 14:00</p>
-</div>
-
+<nav class="nav"><a class="" href="#"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6"/><path d="M20 20l-3.5-3.5"/></svg>Search</a><a class="active" href="#"><svg viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M8 3v4M16 3v4M4 10h16"/></svg>Bookings</a><a class="" href="#"><svg viewBox="0 0 24 24"><path d="M6 16h12l-1-2V10a5 5 0 0 0-10 0v4z"/><path d="M10 18a2 2 0 0 0 4 0"/></svg>Alerts</a></nav>
 </main>
 </body>
 </html>
