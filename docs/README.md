@@ -21,4 +21,11 @@ The Software Requirements Specification is the requirements baseline for design 
 - [Homease-SRS.pdf](srs/Homease-SRS.pdf)
 - [Homease-SRS.md](srs/Homease-SRS.md)
 
-Later deliverables, including the SDD, should be added here as they are completed.
+## SDD
+
+The Software Design Document is the design baseline from SRS version 1.2. Wireframes and mockups are pending until the screen-design pass.
+
+- [Homease-SDD.pdf](sdd/Homease-SDD.pdf)
+- [Homease-SDD.md](sdd/Homease-SDD.md)
+
+Later deliverables should be added here as they are completed.
